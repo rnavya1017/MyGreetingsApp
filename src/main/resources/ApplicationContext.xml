@@ -22,13 +22,13 @@
                   value="org.postgresql.Driver"/>
 
         <property name="url"
-                  value="jdbc:postgresql://localhost:5432/greetingsdb"/>
+                  value="jdbc:postgresql://localhost:5432/your_databasename"/>
 
         <property name="username"
                   value="postgres"/>
 
         <property name="password"
-                  value="navya1017"/>
+                  value="your_password"/>
 
     </bean>
 
